@@ -1,3 +1,21 @@
 spring:
   application:
     name: AuthenticationApp
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/auth_app_yt
+    username: root
+    password: root
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+        format_sql: false
+    show-sql: true
+
+server:
+  port: 8083
+
